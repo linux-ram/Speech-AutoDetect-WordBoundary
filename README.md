@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/bcf8f6d2-961b-499e-8742-4cb91730c825
 
 Clip 1: LibriSpeech recording ("the papers sheet by sheet from the central table"). Yellow bands mark lip closures on the "p" in "papers" and the "b" in "table". Short-time energy marks a boundary inside both words; pace-adaptive scaling keeps both intact.
 
-Duration scaling and pace-adaptive scaling require the script's words in spoken order.
+Duration scaling and pace-adaptive scaling require the script's words in spoken order (so their panels in the clips show word labels); short-time energy does not use the transcript.
 
 ## Running it
 
