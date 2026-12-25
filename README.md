@@ -14,8 +14,6 @@ Detect_WordBoundary
 
 To use the second recording, change the file name on lines 5 and 11 of the script to `sraa_mgamaiy_v24_s30`, keeping the `.wav` and `.TextGrid` endings.
 
-It also runs in GNU Octave 9.4 with the `signal` package, which is how it was last tested.
-
 ## How it works
 
 1. Compute the energy in short overlapping windows.
