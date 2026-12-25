@@ -8,7 +8,7 @@ MATLAB code that finds word start and end times in a recorded sentence. It inclu
 
 https://github.com/user-attachments/assets/bcf8f6d2-961b-499e-8742-4cb91730c825
 
-Figure 1: LibriSpeech recording ("the papers sheet by sheet from the central table"). Yellow bands mark lip closures on the "p" in "papers" and the "b" in "table". Short-time energy marks a boundary inside both words; pace-adaptive scaling keeps both intact.
+Clip 1: LibriSpeech recording ("the papers sheet by sheet from the central table"). Yellow bands mark lip closures on the "p" in "papers" and the "b" in "table". Short-time energy marks a boundary inside both words; pace-adaptive scaling keeps both intact.
 
 Duration scaling and pace-adaptive scaling require the script's words in spoken order.
 
@@ -52,11 +52,11 @@ Across the 100 held-out recordings, short-time energy placed a boundary at 84 of
 
 https://github.com/user-attachments/assets/5657b4d6-49b2-4d2e-99ae-247a1adae682
 
-Figure 2: First sample ("Once, there was a meadow where animals grazed."). Spoken slowly, so fixed duration scaling does worse than short-time energy (112.1 ms vs 71.4 ms); pace-adaptive scaling cuts the error to 47.5 ms. The yellow band marks the "g" at the start of "grazed", where short-time energy splits the word.
+Clip 2: First sample ("Once, there was a meadow where animals grazed."). Spoken slowly, so fixed duration scaling does worse than short-time energy (112.1 ms vs 71.4 ms); pace-adaptive scaling cuts the error to 47.5 ms. The yellow band marks the "g" at the start of "grazed", where short-time energy splits the word.
 
 https://github.com/user-attachments/assets/0d932bd0-02e4-4774-88ba-8d0c75abf858
 
-Figure 3: Second sample ("he'll go outside and put it on the clothesline"). Includes "clothesline", which is not in `word_durations.csv`. Pace-adaptive scaling cuts the error to 59.4 ms (from 121.1 ms for short-time energy and 96.3 ms for duration scaling). Yellow bands mark closures on the "p" in "put", "t" in "it", "k" at the start of "clothesline", and a short closure inside "clothesline"; pace-adaptive scaling keeps each word in one piece.
+Clip 3: Second sample ("he'll go outside and put it on the clothesline"). Includes "clothesline", which is not in `word_durations.csv`. Pace-adaptive scaling cuts the error to 59.4 ms (from 121.1 ms for short-time energy and 96.3 ms for duration scaling). Yellow bands mark closures on the "p" in "put", "t" in "it", "k" at the start of "clothesline", and a short closure inside "clothesline"; pace-adaptive scaling keeps each word in one piece.
 
 ## Why it generalizes
 
@@ -72,7 +72,7 @@ Pace-adaptive scaling is not trained on any speaker; only the pace is estimated 
 
 ## Credits
 
-[LibriSpeech](https://www.openslr.org/12) (Vassil Panayotov et al.) and [LibriSpeech Alignments](https://zenodo.org/records/2619474) (Loren Lugosch, Montreal Forced Aligner), both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `word_durations.csv` and Figure 1 (1580-141083-0025) come from them.
+[LibriSpeech](https://www.openslr.org/12) (Vassil Panayotov et al.) and [LibriSpeech Alignments](https://zenodo.org/records/2619474) (Loren Lugosch, Montreal Forced Aligner), both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `word_durations.csv` and Clip 1 (1580-141083-0025) come from them.
 
 ## License
 
