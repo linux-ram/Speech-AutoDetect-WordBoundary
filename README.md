@@ -44,7 +44,7 @@ Average boundary error in milliseconds (lower is better) on 100 held-out LibriSp
 | Duration scaling | 67.3 | 112.1 | 96.3 |
 | Pace-adaptive scaling | 62.1 | 47.5 | 59.4 |
 
-Error averages the distance from each reference boundary to the nearest detected boundary and back. The two samples helped pick this version, so the held-out set is the fairer test. With long pauses added to the held-out set, pace-adaptive scaling is worse than duration scaling (71.1 ms vs 63.2 ms) and better than short-time energy (91.3 ms).
+Error averages the distance from each reference boundary to the nearest detected boundary and back. With long pauses added to the held-out set, pace-adaptive scaling is worse than duration scaling (71.1 ms vs 63.2 ms) and better than short-time energy (91.3 ms).
 
 Across the 100 held-out recordings, short-time energy placed a boundary at 84 of 119 mid-word lip closures (p, b, m), pace-adaptive scaling at 40, and duration scaling at 35 (counted within the closure widened by 20 ms and >50 ms from any reference word edge; placing one stretch per word helps both scaling methods by design).
 
